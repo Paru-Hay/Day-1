@@ -1,0 +1,5 @@
+a = input("Enter a list of numbers separated by commas: ")
+list = a.split(", ")
+tuple = tuple(list)
+print("List:", list)
+print("Tuple:", tuple)
